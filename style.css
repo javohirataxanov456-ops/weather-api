@@ -1,0 +1,26 @@
+body{
+    background-color: cadetblue;
+    text-align: center;
+}
+.inp{
+    height: 25px;
+    border-radius: 5px;
+    border-style: none;
+}
+button{
+    height: 27px;
+    background-color: wheat;
+    border-radius: 5px;
+    border-style: none;
+
+}
+.result{
+    width: 400px;
+    height: 250px;
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    border: 1px solid white;
+    margin-top: 20px;
+    border-radius: 10px;
+}
